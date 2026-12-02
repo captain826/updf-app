@@ -1,0 +1,30 @@
+# UPDF: Sign & Compress PDF (iPhone)
+
+> Resize a photo to the exact KB size a form asks for. Sign and fill a PDF in a minute. Compress, merge and convert files. UPDF does it all on your iPhone, offline: no account, no uploads, no tracking. App Store: https://apps.apple.com/app/id6838709772
+
+Anyone filling in forms on their phone: job, school, visa and government applications that want a photo under a KB limit, a signed PDF, or a smaller file.
+
+## Guides
+- [How to make a photo under 200 KB on iPhone](https://captain826.github.io/updf-app/guides/photo-under-200-kb-iphone.html): A form rejected your photo because it is too big? Shrink it to 200 KB or any size you need on your iPhone, offline, in under a minute.
+- [How to reduce a photo to 100 KB or 50 KB for an online form](https://captain826.github.io/updf-app/guides/photo-under-100-kb-online-form.html): Need a photo under 100 KB or 50 KB for an application or government form? Do it on your iPhone with an exact KB target and see the final size before you upload.
+- [How to convert HEIC to JPG on iPhone](https://captain826.github.io/updf-app/guides/heic-to-jpg-iphone.html): A website won't accept your iPhone photo? Convert HEIC to JPG (or PNG) on your iPhone, offline, without uploading it anywhere.
+- [How to sign a PDF on iPhone without printing](https://captain826.github.io/updf-app/guides/sign-pdf-iphone.html): Sign and fill a PDF on your iPhone in a minute: draw, type or use a photo of your signature, and save a signed copy. Free in UPDF.
+- [How to compress a PDF on iPhone](https://captain826.github.io/updf-app/guides/compress-pdf-iphone.html): PDF too big to email or upload? Compress it on your iPhone and see the real new size before you save.
+- [طريقة تصغير حجم الصورة إلى ٢٠٠ كيلوبايت في الآيفون](https://captain826.github.io/updf-app/ar/guides/photo-under-200-kb-iphone.html)
+- [طريقة تصغير الصورة إلى ١٠٠ أو ٥٠ كيلوبايت لنموذج إلكتروني](https://captain826.github.io/updf-app/ar/guides/photo-under-100-kb-online-form.html)
+- [طريقة تحويل صور HEIC إلى JPG في الآيفون](https://captain826.github.io/updf-app/ar/guides/heic-to-jpg-iphone.html)
+- [طريقة توقيع ملف PDF في الآيفون دون طباعة](https://captain826.github.io/updf-app/ar/guides/sign-pdf-iphone.html)
+- [طريقة ضغط ملف PDF في الآيفون](https://captain826.github.io/updf-app/ar/guides/compress-pdf-iphone.html)
+
+## Pages
+- [Home](https://captain826.github.io/updf-app/)
+- [العربية](https://captain826.github.io/updf-app/ar/)
+- [Support](https://captain826.github.io/updf-app/support.html)
+- [Privacy Policy](https://captain826.github.io/updf-app/privacy.html)
+
+## FAQ
+- What is free in UPDF? View, annotate, fill and sign PDFs; resize and convert single photos; photos to PDF; organise pages; PDF to text. UPDF Pro unlocks every other tool and is available monthly, yearly, or as a one-time lifetime purchase.
+- Does UPDF upload my files? No. UPDF has no servers and works in airplane mode. Your files, signatures and photos stay on your iPhone.
+- Can I resize a photo to an exact KB size? Yes. Choose File size and type the size, such as 200 KB. UPDF shows the final size before you save, and tells you if a size can't be reached.
+- Does UPDF work with Arabic? The app's interface is in English for now. It supports Arabic text inside files, for filling forms and text recognition.
+- Can I use it from the Photos or Files app? Yes. Use the share sheet to resize or convert straight from Photos or Files. UPDF also has Shortcuts actions.
