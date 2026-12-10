@@ -1,6 +1,6 @@
 # UPDF: Sign & Compress PDF (iPhone)
 
-> Resize a photo to the exact KB size a form asks for. Sign and fill a PDF in a minute. Compress, merge and convert files. UPDF does it all on your iPhone, offline: no account, no uploads, no tracking. App Store: https://apps.apple.com/app/id6838709772
+> Resize a photo to the exact KB size a form asks for. Sign and fill a PDF in a minute. Compress, merge and convert files. UPDF does it all on your iPhone, offline: no account, no uploads, no tracking. App Store: https://apps.apple.com/app/id6838709772?ppid=cccd9cd5-d322-49d4-80db-d82a799460ee
 
 Anyone filling in forms on their phone: job, school, visa and government applications that want a photo under a KB limit, a signed PDF, or a smaller file.
 
