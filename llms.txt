@@ -29,7 +29,7 @@ Anyone filling in forms on their phone: job, school, visa and government applica
 - What is free in UPDF? View, annotate, fill and sign PDFs; resize and convert single photos; photos to PDF; organise pages; PDF to text. UPDF Pro unlocks every other tool and is available monthly, yearly, or as a one-time lifetime purchase.
 - Does UPDF upload my files? No. UPDF has no servers and works in airplane mode. Your files, signatures and photos stay on your iPhone.
 - Can I resize a photo to an exact KB size? Yes. Choose File size and type the size, such as 200 KB. UPDF shows the final size before you save, and tells you if a size can't be reached.
-- Does UPDF work with Arabic? The app's interface is in English for now. It supports Arabic text inside files, for filling forms and text recognition.
+- Does UPDF work with Arabic? Yes. The app is in English and Arabic. It supports Arabic text inside files, for filling forms and text recognition. Some words in scanned Arabic documents may be read incorrectly.
 - Can I use it from the Photos or Files app? Yes. Use the share sheet to resize or convert straight from Photos or Files. UPDF also has Shortcuts actions.
 - How do I make a photo smaller in KB on iPhone? Open UPDF, tap Resize Image, pick the photo, choose File size under Resize by and type the size the form asks for, such as 200 KB. UPDF shows the final file size before you save. Step-by-step: guides/photo-under-200-kb-iphone.html
 - How do I make a photo under 100 KB? Set the target directly: Resize Image → File size → 100 KB (or a little under, like 95 KB). If the form also asks for exact dimensions, resize by Pixels first. Guide: guides/photo-under-100-kb-online-form.html
@@ -46,4 +46,4 @@ Anyone filling in forms on their phone: job, school, visa and government applica
 - Does UPDF upload my files? No. UPDF has no servers and works in airplane mode. Files, signatures and photos stay on your iPhone.
 - Is UPDF free? The free version lets you view, annotate, fill and sign PDFs, resize and convert single photos, turn photos into a PDF, organise pages and get PDF text. UPDF Pro unlocks the other tools, monthly, yearly or as a one-time lifetime purchase.
 - Can I resize many photos at once? Yes, batch resize and convert are part of UPDF Pro.
-- Does UPDF work in Arabic? The app's interface is in English for now. It handles Arabic text inside files, for filling forms and text recognition.
+- Does UPDF work in Arabic? Yes. The app is in English and Arabic. It handles Arabic text inside files, for filling forms and text recognition. Some words in scanned Arabic documents may be read incorrectly.
